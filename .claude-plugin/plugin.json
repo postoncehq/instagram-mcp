@@ -1,5 +1,5 @@
 {
-  "name": "instagram-mcp",
+  "name": "postonce-instagram",
   "version": "0.1.0",
   "description": "Instagram MCP server and skills: write, publish and schedule Instagram posts, carousels and Reels through Instagram's official API, via PostOnce.",
   "author": {
@@ -17,7 +17,7 @@
     "postonce"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "displayName": "Instagram MCP",
+  "displayName": "PostOnce for Instagram",
   "privacyPolicyUrl": "https://postonce.to/privacy-policy",
   "termsOfServiceUrl": "https://postonce.to/tos",
   "supportUrl": "https://postonce.to/contact",
