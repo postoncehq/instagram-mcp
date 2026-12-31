@@ -30,7 +30,7 @@ Mix formats so the grid doesn't repeat, and match each idea to the format that s
 | Carousel (2–10 items) | Tips, steps, before/after, stories worth saving | `instagram-carousel-maker` |
 | Photo post | Announcements, products, moments, quotes | `instagram-caption-generator` |
 
-Stories can't be published through this server, so leave them out of the scheduled plan. If the user wants Story ideas, list them separately for them to post in the app.
+Stories can be scheduled with `platform_options: {"publish_as_story": true}` (one image or one video, no stickers or links). Include them only if the user wants Stories.
 
 Give the plan as a table: date and time, pillar, format, hook or first line, media needed, status. Spread pillars across the week. Put the strongest idea early in the run. Post times: use the user's own best times if they know them; otherwise pick consistent times when their audience is likely awake and say it's a starting point to test.
 

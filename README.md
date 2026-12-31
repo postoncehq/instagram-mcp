@@ -37,6 +37,9 @@ Full setup guide with examples: [postonce.to/mcp/instagram](https://postonce.to/
 | Publish a photo post now | `create_post` with one image on your connected Instagram account |
 | Post a carousel (2 to 10 photos or videos, mixed) | `create_upload_url`, upload each file, then `create_post` with `media` in order |
 | Post a Reel (3 seconds to 15 minutes) with a custom cover | `create_post` with one video; `thumbnail_url` sets the cover |
+| Post a Story (one image or one video) | `platform_options: {"publish_as_story": true}` |
+| Post a Trial Reel, shown to non-followers first | `platform_options: {"publish_as_trial_reel": true}`, if Instagram offers Trial Reels on your account |
+| Invite up to 3 collaborators | `platform_options: {"collaborators": ["username"]}` |
 | Schedule any of these for later | `create_post` with `publish_at` |
 | Label a post as AI-generated | `platform_options: {"ai_generated": true}` |
 | Save a draft to finish later | `create_draft` |
@@ -47,7 +50,7 @@ Full setup guide with examples: [postonce.to/mcp/instagram](https://postonce.to/
 
 Captions go up to 2,200 characters. Images are published as JPEG, up to 8 MB, between 4:5 portrait and 1.91:1 landscape.
 
-Not supported: Stories, text-only posts, collaborators, user tags, location, alt text, first comments, reading or replying to comments, DMs, and editing or deleting posts that are already live. This server publishes; it doesn't browse Instagram for you.
+Not supported: text-only posts, user tags, location, alt text, first comments, reading or replying to comments, DMs, and editing or deleting posts that are already live. This server publishes; it doesn't browse Instagram for you.
 
 ## What the server's tools can do
 
@@ -115,7 +118,7 @@ Yes. Posts go through Instagram's official posting API with the permissions you 
 Yes. One video publishes as a Reel (3 seconds to 15 minutes, up to 1 GB), and you can set its cover image. Carousels take 2 to 10 photos or videos, mixed; carousel videos must be 3 to 60 seconds.
 
 **Can it post Instagram Stories?**
-No. Stories can't be published through this server. Feed posts, carousels and Reels can.
+Yes. Ask for a Story with one image or one video. Stickers, links and music can't be added.
 
 **Do I need an Instagram developer app or API approval?**
 No. PostOnce holds the Instagram API access; you just connect your Business or Creator account.
